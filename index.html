@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengendalian Diri dalam Perspektif Hadis Nabi</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; display: flex; flex-direction: column; height: 100vh; }
+        header { background-color: #2e7d32; color: white; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+        .nav-container { display: flex; gap: 10px; flex-wrap: wrap; }
+        
+        /* Gaya Tombol Utama (PC) */
+        .home-btn, .dropbtn { background-color: #ffffff; color: #2e7d32; padding: 10px 15px; text-decoration: none; font-weight: bold; border-radius: 4px; font-size: 14px; display: inline-block; border: none; cursor: pointer; }
+        .home-btn:hover, .dropdown:hover .dropbtn { background-color: #e8f5e9; }
+
+        /* Dropdown Utama (PC) */
+        .dropdown { position: relative; display: inline-block; }
+        .dropdown-content { display: none; position: absolute; right: 0; background-color: #f9f9f9; min-width: 260px; box-shadow: 0px 8px 16px rgba(0,0,0,0.2); z-index: 10; border-radius: 4px; margin-top: 2px; }
+        .dropdown:hover .dropdown-content { display: block; }
+
+        /* Item Dropdown (PC) */
+        .dropdown-content a, .nested-dropdown > span { color: #333; padding: 12px 16px; text-decoration: none; display: block; font-size: 14px; cursor: pointer; box-sizing: border-box; }
+        .dropdown-content a:hover, .nested-dropdown:hover > span { background-color: #e8f5e9; color: #2e7d32; }
+
+        .divider { border-top: 1px solid #ddd; margin: 4px 0; }
+
+        /* Submenu Bercabang (PC - Muncul di Sisi Kiri) */
+        .nested-dropdown { position: relative; }
+        .nested-content { display: none; position: absolute; right: 100%; left: auto; top: 0; background-color: #ffffff; min-width: 280px; box-shadow: -4px 8px 16px rgba(0,0,0,0.15); border-radius: 4px; z-index: 20; }
+        .nested-dropdown:hover .nested-content { display: block; }
+        .nested-dropdown > span::before { content: "◂ "; color: #888; float: left; margin-right: 5px; }
+
+        iframe { flex-grow: 1; border: none; width: 100%; height: 100%; }
+
+        /* ======================================================== */
+        /* CSS KHUSUS LAYAR HP (ANDROID & IOS)                      */
+        /* ======================================================== */
+        @media screen and (max-width: 768px) {
+            header { padding: 8px 12px; gap: 5px; }
+            header h3 { font-size: 14px; width: 100%; text-align: center; margin-bottom: 3px !important; }
+            .nav-container { width: 100%; justify-content: center; gap: 5px; }
+            
+            .home-btn, .dropbtn { padding: 8px 12px; font-size: 12px; }
+            
+            /* Buat dropdown memenuhi lebar layar agar mudah ditekan */
+            .dropdown { position: static; }
+            .dropdown-content { left: 10px; right: 10px; min-width: auto; max-height: 70vh; overflow-y: auto; }
+            
+            /* Ubah struktur menu bercabang agar membuka KE BAWAH (bukan ke samping) */
+            .nested-content { position: static; width: 100%; box-shadow: none; background-color: #f1f1f1; border-radius: 0; padding-left: 10px; box-sizing: border-box; }
+            
+            /* Indikator Panah di HP berubah menjadi ke bawah saat aktif */
+            .nested-dropdown > span::before { content: "▸ "; float: none; margin-right: 5px; }
+            .nested-dropdown:hover > span::before { content: "▾ "; }
+            
+            /* Ukuran font link sub-bab di HP disesuaikan */
+            .dropdown-content a, .nested-dropdown > span { padding: 10px 12px; font-size: 13px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h3 style="margin:0;">Studi Tematik Hadis</h3>
+    <div class="nav-container">
+        <a href="cover.html" target="contentFrame" class="home-btn">🏠 Beranda</a>
+        
+        <!-- Menu Tunggal yang Berisi Menu Bercabang -->
+        <div class="dropdown">
+            <button class="dropbtn">📖 Daftar Isi Buku ▾</button>
+            <div class="dropdown-content">
+                
+                <!-- Cabang Bab I -->
+                <div class="nested-dropdown">
+                    <span>Bab I: Pengendalian Emosi</span>
+                    <div class="nested-content">
+                        <a href="bab1.html#sub1" target="contentFrame">Kekuatan Sejati Mengendalikan Amarah</a>
+                        <a href="bab1.html#sub2" target="contentFrame">Larangan Marah (Wasiat Nabi)</a>
+                        <a href="bab1.html#sub3" target="contentFrame">Keutamaan Menahan Amarah</a>
+                        <a href="bab1.html#sub4" target="contentFrame">Keutamaan Memaafkan</a>
+                    </div>
+                </div>
+
+                <!-- Cabang Bab II -->
+                <div class="nested-dropdown">
+                    <span>Bab II: Pengendalian Lisan</span>
+                    <div class="nested-content">
+                        <a href="bab2.html#sub1" target="contentFrame">Menjaga Lisan & Cermin Keimanan</a>
+                        <a href="bab2.html#sub2" target="contentFrame">Bahaya Ucapan bagi Akhirat</a>
+                        <a href="bab2.html#sub3" target="contentFrame">Meninggalkan Hal Tak Bermanfaat</a>
+                    </div>
+                </div>
+
+                <!-- Cabang Bab III -->
+                <div class="nested-dropdown">
+                    <span>Bab III: Syahwat & Konsumsi</span>
+                    <div class="nested-content">
+                        <a href="bab3.html#sub1" target="contentFrame">Pernikahan dan Puasa</a>
+                        <a href="bab3.html#sub2" target="contentFrame">Larangan Berlebih-lebihan</a>
+                        <a href="bab3.html#sub3" target="contentFrame">Menjaga Perut</a>
+                    </div>
+                </div>
+
+                <!-- Cabang Bab IV -->
+                <div class="nested-dropdown">
+                    <span>Bab IV: Nafsu & Orientasi Hidup</span>
+                    <div class="nested-content">
+                        <a href="bab4.html#sub1" target="contentFrame">Kecerdasan Hakiki vs Hawa Nafsu</a>
+                        <a href="bab4.html#sub2" target="contentFrame">Zuhud Jalan Cinta Allah & Manusia</a>
+                        <a href="bab4.html#sub3" target="contentFrame">Bahaya Ketamakan Dunia</a>
+                    </div>
+                </div>
+
+                <!-- Cabang Bab V -->
+                <div class="nested-dropdown">
+                    <span>Bab V: Kesabaran</span>
+                    <div class="nested-content">
+                        <a href="bab5.html#sub1" target="contentFrame">Kesabaran saat Ujian Pertama</a>
+                        <a href="bab5.html#sub2" target="contentFrame">Puasa Sunnah & Pengendalian Emosi</a>
+                    </div>
+                </div>
+
+                <!-- Garis pembatas untuk bagian akhir buku -->
+                <div class="divider"></div>
+                
+                <a href="daftar_pustaka.html" target="contentFrame">📚 Daftar Pustaka</a>
+                <a href="profil.html" target="contentFrame">👤 Profil Editor</a>
+                
+            </div>
+        </div>
+    </div>
+</header>
+
+<iframe src="cover.html" name="contentFrame"></iframe>
+
+</body>
+</html>
